@@ -21,7 +21,7 @@ const BlogCard=({
     const [expanded,setExpanded]=useState(false)
   return (
 
-    <Card className="bg-zinc-900 border-none overflow-hidden">
+    <Card className="bg-zinc-850 border-none overflow-hidden">
 
       <Image
         src={image}
